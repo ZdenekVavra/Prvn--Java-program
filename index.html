@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Najdi Maximum</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1 id="main-title">Najdi maximum ze tří čísel</h1>
+    <div id="main-card">
+    <form id="maxForm" onsubmit="return false;">
+            <label for="cislo1" class="form-label">Číslo 1:</label>
+            <input type="text" id="cislo1" name="cislo1" class="form-input">
+            <label for="cislo2" class="form-label">Číslo 2:</label>
+            <input type="text" id="cislo2" name="cislo2" class="form-input">
+            <label for="cislo3" class="form-label">Číslo 3:</label>
+            <input type="text" id="cislo3" name="cislo3" class="form-input">
+            <button type="button" id="najdiMax" onclick="najdiMaximum();" class="form-button">Najdi maximum</button>
+        </form>
+    <label for="vysledek" class="form-label result-label">Výsledek:</label>
+        <textarea id="vysledek" rows="2" readonly class="form-input result-area"></textarea>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
